@@ -1,0 +1,28 @@
+body 
+{
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    transition: background-color 0.3s ease;
+    background-color: grey;
+}
+
+.hidden 
+{
+    display: none;
+}
+
+#result
+{
+    margin-top: 20px;
+}
+
+#savedWords li 
+{
+    cursor: pointer;
+    color: blue;
+}
+
+#savedWords li:hover 
+{
+    text-decoration: underline;
+}
